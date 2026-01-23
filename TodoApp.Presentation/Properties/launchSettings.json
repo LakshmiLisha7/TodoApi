@@ -1,0 +1,12 @@
+﻿{
+  "profiles": {
+    "TodoApp.Presentation":{
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": true,
+      "applicationUrl": "http://localhost:5202",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT":"Development"}
+    }
+  }
+}
